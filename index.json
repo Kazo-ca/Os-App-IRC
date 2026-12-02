@@ -2,6 +2,11 @@
   "appId": "ca.kazo.irc",
   "versions": [
     {
+      "version": "1.0.4",
+      "path": "1.0.4/ca.kazo.irc-1.0.4.kazoapp",
+      "sha256": "2d255d2fdf71ecda6aa2b7085d36137a4a415c1af7348bd5d5d502f38731f4b3"
+    },
+    {
       "version": "1.0.4-beta.1",
       "path": "1.0.4-beta.1/ca.kazo.irc-1.0.4-beta.1.kazoapp",
       "sha256": "bff144d31c594c9ccc0ad98d953c951df8b558891b646b9288838c45c0890ef8"
